@@ -1,4 +1,11 @@
-# Runtime database; the historical JSON remains tracked and read-only.
+# Dependencies
+node_modules/
+
+# macOS
+.DS_Store
+
+# Runtime data (may contain device fingerprints; never commit)
+backend/data/leaderboard.json
 backend/data/*.sqlite
 backend/data/*.sqlite-shm
 backend/data/*.sqlite-wal
